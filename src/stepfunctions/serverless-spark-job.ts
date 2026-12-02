@@ -14,9 +14,9 @@ import {
   LogLevel,
   Pass,
   StateMachine,
+  StateMachineProps,
   Succeed,
 } from 'aws-cdk-lib/aws-stepfunctions';
-import { StateMachineProps } from 'aws-cdk-lib/aws-stepfunctions/lib/state-machine';
 import { ApplicationConfiguration, CallAwsService, LambdaInvoke } from 'aws-cdk-lib/aws-stepfunctions-tasks';
 import { Construct } from 'constructs';
 import { EzConstruct } from '../ez-construct';
